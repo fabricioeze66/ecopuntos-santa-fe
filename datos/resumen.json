@@ -1,0 +1,45 @@
+{
+ "ecopuntos": 13,
+ "poblacion": 305678,
+ "por_clase": {
+  "menos de 800 m": {
+   "personas": 94135,
+   "pct": 30.8
+  },
+  "800 m a 1,5 km": {
+   "personas": 104799,
+   "pct": 34.3
+  },
+  "1,5 a 2,5 km": {
+   "personas": 56215,
+   "pct": 18.4
+  },
+  "más de 2,5 km": {
+   "personas": 50529,
+   "pct": 16.5
+  }
+ },
+ "dist_mediana_m": 1140,
+ "personas_por_ecopunto": {
+  "Plazoleta Alemania": 12012,
+  "Parque Alberdi": 17195,
+  "Estación Belgrano": 7515,
+  "Parque Federal": 21926,
+  "Costanera Oeste": 10421,
+  "Parque Garay": 25540,
+  "Rotonda Guadalupe": 30759,
+  "Paseo del Restaurador": 14055,
+  "Plaza Fournier": 25531,
+  "Colastiné": 27170,
+  "Las Flores": 92883,
+  "El Pozo": 5421,
+  "Centenario": 15250
+ },
+ "barrios_populares": {
+  "barrios": 70,
+  "familias": 19276,
+  "familias_a_mas_de_1500m": 10509,
+  "barrios_a_mas_de_1500m": 43,
+  "dist_mediana_familias_m": 1622
+ }
+}

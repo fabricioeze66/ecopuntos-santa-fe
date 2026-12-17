@@ -1,0 +1,14 @@
+id,nombre,ubicacion,lat,lon,precision,fuente
+1,Plazoleta Alemania,"Av. Illia, barrio Candioti Sur",-31.6625831,-60.7139634,exacta,Mapa municipal de ECO Puntos (Google My Maps)
+2,Parque Alberdi,"Av. Rivadavia, Centro",-31.6484196,-60.7058274,exacta,Mapa municipal de ECO Puntos (Google My Maps)
+3,Estación Belgrano,"Dorrego, barrio Candioti Norte",-31.6389097,-60.6868589,exacta,Mapa municipal de ECO Puntos (Google My Maps)
+4,Parque Federal,"Pedro Víttori, barrio Sargento Cabral",-31.6193293,-60.6975734,exacta,Mapa municipal de ECO Puntos (Google My Maps)
+5,Costanera Oeste,"Av. Almirante Brown 5294, Siete Jefes",-31.6235595,-60.6786075,exacta,Mapa municipal de ECO Puntos (Google My Maps)
+6,Parque Garay,"Salvador Caputto, Parque Garay",-31.6370392,-60.7184638,exacta,Mapa municipal de ECO Puntos (Google My Maps)
+7,Rotonda Guadalupe,"Javier de la Rosa, Guadalupe Central",-31.6036794,-60.6722004,exacta,Mapa municipal de ECO Puntos (Google My Maps)
+8,Paseo del Restaurador,"Cándido Pujato, barrio Mariano Comas",-31.6347061,-60.7006358,exacta,Mapa municipal de ECO Puntos (Google My Maps)
+9,Plaza Fournier,Castelli y San Lorenzo,-31.6044401,-60.7060175,plaza (OpenStreetMap),El Litoral 28/06/2023 + OpenStreetMap
+10,Colastiné,Colectora RP1 frente al camping de ASOEM,-31.6269306,-60.6074831,aproximada (camping ASOEM),El Litoral 28/06/2023 + OpenStreetMap
+11,Las Flores,Av. Peñaloza y Regimiento 12 de Infantería,-31.5937121,-60.7122036,cruce de calles (OpenStreetMap),El Litoral 07/10/2024 + OpenStreetMap
+12,El Pozo,barrio El Pozo,-31.6366019,-60.6589081,aproximada (centro del barrio),El Litoral 29/12/2025 + OpenStreetMap
+13,Centenario,barrio Centenario,-31.665189,-60.7218755,aproximada (centro del barrio),El Litoral 29/12/2025 + OpenStreetMap

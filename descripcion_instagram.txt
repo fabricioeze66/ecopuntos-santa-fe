@@ -1,0 +1,18 @@
+¿A cuánto te queda el ecopunto?
+
+Santa Fe capital tiene 13 ecopuntos con atención, abiertos de lunes a domingo de 9 a 19 h. Medimos a qué distancia queda el más cercano para cada zona de la ciudad donde vive gente.
+
+El 31 % de la población lo tiene a menos de 800 metros, unos 10 minutos caminando, sobre todo en el centro y el norte.
+1 de cada 6 vecinos vive a más de 2,5 km, en los bordes de la ciudad: el oeste, el norte y la costa.
+En los barrios populares la distancia pesa más: el 55 % de sus familias vive a más de 1,5 km. En toda la ciudad, ese número es el 35 %.
+
+En la última placa están los 13 ecopuntos y qué se puede llevar: secos limpios, electrónicos, pilas algunos días y aceite de cocina usado. A cambio dan plantines, semillas o chips de leña.
+
+Cómo se midió: distancia en línea recta desde cada hexágono de 400 m con población. Por calle el camino es más largo. Las ubicaciones de El Pozo y Centenario son aproximadas. No se incluyen las campanas verdes sin personal.
+
+Fuentes: Municipalidad de Santa Fe, El Litoral, Kontur Population, RENABAP, Ley 11.730 (IDESF).
+Mapa en QGIS, diseño en Inkscape. Datos y código en github.com/fabricioeze66/ecopuntos-santa-fe
+
+¿Hay un ecopunto cerca de tu casa? Contanos en los comentarios.
+
+#SantaFe #Ecopuntos #Reciclaje #Cartografía #Geografía #QGIS #MapasSociales #ParaleloSur
