@@ -37,13 +37,16 @@ o.append('</g>')
 cx0, cy0, cw, ch = 110, y2 + 104, 860, 560
 vx, vy, vw, vh = 10, 90, 700, 700 * ch / cw
 o.append(f'<g inkscape:groupmode="layer" inkscape:label="Mapa"><g transform="rotate(-1.5 {cx0+cw/2} {cy0+ch/2})"><g filter="url(#sombra)"><rect x="{cx0-14}" y="{cy0-14}" width="{cw+28}" height="{ch+28}" fill="{CARTA}" stroke="{TINTA}" stroke-width="3"/></g>')
-o.append(f'<svg x="{cx0}" y="{cy0}" width="{cw}" height="{ch}" viewBox="{vx} {vy} {vw} {vh:.1f}" preserveAspectRatio="xMidYMid slice"><rect x="{vx}" y="{vy}" width="{vw}" height="{vh}" fill="{PAPEL}"/>')
+# recorte con clipPath y transform (Inkscape no recorta un <svg> anidado)
+k = cw / vw
+o.append(f'<clipPath id="recorte"><rect x="{cx0}" y="{cy0}" width="{cw}" height="{ch}"/></clipPath><g clip-path="url(#recorte)">'
+         f'<rect x="{cx0}" y="{cy0}" width="{cw}" height="{ch}" fill="{PAPEL}"/><g transform="translate({cx0 - vx*k:.2f} {cy0 - vy*k:.2f}) scale({k:.5f})">')
 for c in ('agua', 'hexagonos', 'limite'):
     o.append(f'<image x="0" y="0" width="{MW}" height="{MH:.1f}" xlink:href="{b64("capas/" + c + ".png")}"/>')
 for _, e in eco.iterrows():
     x, y = G(e.lon, e.lat)
     o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="12" fill="{ROJO}" stroke="{PAPEL}" stroke-width="2.5"/>')
-o.append('</svg>')
+o.append('</g></g>')
 o.append(f'<rect x="{cx0}" y="{cy0}" width="{cw}" height="{ch}" fill="none" stroke="{TINTA}" stroke-width="3"/>')
 # mini leyenda dentro de la tarjeta
 lx, ly = cx0 + cw - 300, cy0 + ch - 150
